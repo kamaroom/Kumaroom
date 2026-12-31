@@ -19,7 +19,6 @@ var SCHEDULE = [
   { date: "2026-12-25", end: "2026-12-25", status: "few",   note: "다음 날 휴일이라 3일 이상 대여만 가능" },
   { date: "2026-12-30", end: "2026-12-30", status: "closed",    note: "" },
   { date: "2027-01-01", end: "2027-01-02", status: "closed", note: "" },
-  { date: "2027-01-08", end: "2027-01-09", status: "few", note: "" },
   { date: "2027-01-14", end: "2027-01-16", status: "closed", note: "" },
   { date: "2027-01-22", end: "2027-01-24", status: "few", note: "" },
 ];
